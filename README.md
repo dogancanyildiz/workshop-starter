@@ -7,7 +7,7 @@ Kodu AI yazacak, sen anlayacak ve kontrol edeceksin.
 
 ---
 
-## CP1 · Kurulum (15 dk)
+## CP1 · Kurulum (10 dk)
 
 1. Bu sayfanın üstündeki **Use this template → Create a new repository** butonuna bas.
    - Repo adı: istediğin bir isim (ör. `kisisel-sayfa`)
@@ -30,7 +30,7 @@ Kodu AI yazacak, sen anlayacak ve kontrol edeceksin.
 
 ---
 
-## CP2 · AI ile sayfayı doldur (25 dk)
+## CP2 · AI ile sayfayı doldur (20 dk)
 
 1. VS Code'da Copilot Chat'i aç (sağ üstteki sohbet ikonu).
 2. **Önce plan iste, kod isteme:**
@@ -44,7 +44,7 @@ Kodu AI yazacak, sen anlayacak ve kontrol edeceksin.
 
 ---
 
-## CP2.5 · Skill kur, kendin yaz (20 dk)
+## CP2.5 · Skill kur, kendin yaz (15 dk)
 
 **a) Hazır skill kur: Ponytail**
 
@@ -79,7 +79,7 @@ Bir kod parçasını seç → Chat'te `/acikla` yaz.
 
 ---
 
-## CP3 · Hata avı (15 dk)
+## CP3 · Hata avı (10 dk)
 
 Sayfan **stilsiz** görünüyor, değil mi? Bu bir hata.
 
@@ -92,12 +92,13 @@ Sayfan **stilsiz** görünüyor, değil mi? Bu bir hata.
 
 ---
 
-## CP4 · Yayınla (15 dk)
+## CP4 · Yayınla (10 dk)
 
 1. GitHub'da repo → **Settings → Pages**
 2. Source: **Deploy from a branch** · Branch: **main** (checkpoint branch'ine geçtiysen onu seç) · Folder: **/ (root)** → Save
 3. 1-2 dakika sonra linkin hazır: `https://KULLANICI_ADIN.github.io/REPO_ADIN/`
-4. Linkini eğitmenin paylaştığı forma gönder.
+4. Linkini bu reponun **Issue #1** ("Sayfalarımız") sayfasına yorum olarak yaz:
+   <https://github.com/dogancanyildiz/workshop-starter/issues/1>
 
 ✅ **Geçtin mi?** Telefonundan linki açabiliyorsan evet.
 
