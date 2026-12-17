@@ -12,7 +12,7 @@ Kodu AI yazacak, sen anlayacak ve kontrol edeceksin.
 1. Bu sayfanın üstündeki **Use this template → Create a new repository** butonuna bas.
    - Repo adı: istediğin bir isim (ör. `kisisel-sayfa`)
    - **Public** seç
-   - **Include all branches** kutusunu işaretle (geride kalırsan yetişmek için lazım)
+   - Formun en üstündeki **Include all branches** anahtarı **On** olsun (geride kalırsan yetişmek için lazım)
 2. Terminalde:
    ```bash
    git clone https://github.com/KULLANICI_ADIN/REPO_ADIN.git
