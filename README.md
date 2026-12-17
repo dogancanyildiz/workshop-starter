@@ -10,7 +10,9 @@ Kodu AI yazacak, sen anlayacak ve kontrol edeceksin.
 ## CP1 · Kurulum (15 dk)
 
 1. Bu sayfanın üstündeki **Use this template → Create a new repository** butonuna bas.
-   Repo adı: `kullaniciadin.github.io` ya da istediğin bir isim.
+   - Repo adı: istediğin bir isim (ör. `kisisel-sayfa`)
+   - **Public** seç
+   - **Include all branches** kutusunu işaretle (geride kalırsan yetişmek için lazım)
 2. Terminalde:
    ```bash
    git clone https://github.com/KULLANICI_ADIN/REPO_ADIN.git
@@ -38,7 +40,7 @@ Kodu AI yazacak, sen anlayacak ve kontrol edeceksin.
 
 ✅ **Geçtin mi?** Sayfada kendi adın, hakkında yazısı ve linklerin var.
 
-> Yetişemedin mi? `git fetch && git checkout cp-2`
+> Yetişemedin mi? `git checkout cp-2`
 
 ---
 
@@ -93,7 +95,7 @@ Sayfan **stilsiz** görünüyor, değil mi? Bu bir hata.
 ## CP4 · Yayınla (15 dk)
 
 1. GitHub'da repo → **Settings → Pages**
-2. Source: **Deploy from a branch** · Branch: **main** · Folder: **/ (root)** → Save
+2. Source: **Deploy from a branch** · Branch: **main** (checkpoint branch'ine geçtiysen onu seç) · Folder: **/ (root)** → Save
 3. 1-2 dakika sonra linkin hazır: `https://KULLANICI_ADIN.github.io/REPO_ADIN/`
 4. Linkini eğitmenin paylaştığı forma gönder.
 
